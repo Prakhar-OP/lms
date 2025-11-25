@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+node-installer.pkg
+.DS_Store
+backend/dist/
+backend/logs/
+frontend/build/
+target/
+*.log
